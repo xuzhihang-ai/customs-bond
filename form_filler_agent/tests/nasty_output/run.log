@@ -1,0 +1,300 @@
+2026-11-30 20:36:25 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 20:36:25 | INFO | 资料包: tests/nasty_package
+2026-11-30 20:36:25 | INFO | 模板:   ../Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 20:36:25 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 20:36:25 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 7.1ms | ok
+2026-11-30 20:36:25 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 20:36:25 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.3ms | ok
+2026-11-30 20:36:25 | INFO | [FR-3] 档案生成完成，共 11 个有值字段 -> company_profile.json
+2026-11-30 20:36:25 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 20:36:25 | INFO | [FR-5] 写入 17/166 个字段，留空 149 个
+2026-11-30 20:36:25 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 20:36:25 | INFO | === 完成，耗时 0.16s ===
+2026-11-30 20:36:48 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 20:36:48 | INFO | 资料包: tests/nasty_package
+2026-11-30 20:36:48 | INFO | 模板:   ../Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 20:36:48 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 20:36:48 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 6.4ms | ok
+2026-11-30 20:36:48 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 20:36:48 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.3ms | ok
+2026-11-30 20:36:48 | INFO | [FR-3] 档案生成完成，共 12 个有值字段 -> company_profile.json
+2026-11-30 20:36:48 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 20:36:48 | INFO | [FR-5] 写入 18/166 个字段，留空 148 个
+2026-11-30 20:36:48 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 20:36:48 | INFO | === 完成，耗时 0.14s ===
+2026-11-30 20:37:05 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 20:37:05 | INFO | 资料包: tests/nasty_package
+2026-11-30 20:37:05 | INFO | 模板:   ../Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 20:37:05 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 20:37:05 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 6.8ms | ok
+2026-11-30 20:37:05 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.5ms | ok
+2026-11-30 20:37:05 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.3ms | ok
+2026-11-30 20:37:05 | INFO | [FR-3] 档案生成完成，共 15 个有值字段 -> company_profile.json
+2026-11-30 20:37:05 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 20:37:05 | INFO | [FR-5] 写入 25/166 个字段，留空 141 个
+2026-11-30 20:37:05 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 20:37:06 | INFO | === 完成，耗时 0.14s ===
+2026-11-30 20:37:24 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 20:37:24 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 20:37:24 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 20:37:24 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 20:37:24 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 7.4ms | ok
+2026-11-30 20:37:24 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.5ms | ok
+2026-11-30 20:37:24 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 20:37:24 | INFO | [FR-3] 档案生成完成，共 15 个有值字段 -> company_profile.json
+2026-11-30 20:37:24 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 20:37:24 | INFO | [FR-5] 写入 25/166 个字段，留空 141 个
+2026-11-30 20:37:24 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 20:37:24 | INFO | === 完成，耗时 0.17s ===
+2026-11-30 20:37:54 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 20:37:54 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 20:37:54 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 20:37:54 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 20:37:54 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 7.1ms | ok
+2026-11-30 20:37:54 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.5ms | ok
+2026-11-30 20:37:54 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 20:37:54 | INFO | [FR-3] 档案生成完成，共 15 个有值字段 -> company_profile.json
+2026-11-30 20:37:54 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 20:37:54 | INFO | [FR-5] 写入 25/166 个字段，留空 141 个
+2026-11-30 20:37:54 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 20:37:54 | INFO | === 完成，耗时 0.17s ===
+2026-11-30 21:04:56 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:04:56 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:04:56 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:04:56 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:04:56 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.3ms | ok
+2026-11-30 21:04:56 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:04:56 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:04:56 | INFO | [FR-3] 档案生成完成，共 15 个有值字段 -> company_profile.json
+2026-11-30 21:04:56 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:04:56 | INFO | [FR-5] 写入 25/166 个字段，留空 141 个
+2026-11-30 21:04:56 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:04:56 | INFO | === 完成，耗时 0.13s ===
+2026-11-30 21:08:59 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:08:59 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:08:59 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:08:59 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:08:59 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 6.0ms | ok
+2026-11-30 21:08:59 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:08:59 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:08:59 | INFO | [FR-3] 档案生成完成，共 15 个有值字段 -> company_profile.json
+2026-11-30 21:08:59 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:08:59 | INFO | [FR-5] 写入 25/166 个字段，留空 141 个
+2026-11-30 21:08:59 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:08:59 | INFO | === 完成，耗时 0.15s ===
+2026-11-30 21:13:58 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:13:58 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:13:58 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:13:58 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:13:58 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.7ms | ok
+2026-11-30 21:13:58 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.3ms | ok
+2026-11-30 21:13:58 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:13:58 | INFO | [FR-3] 档案生成完成，共 12 个有值字段 -> company_profile.json
+2026-11-30 21:13:58 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:13:58 | INFO | [FR-5] 写入 20/166 个字段，留空 146 个
+2026-11-30 21:13:58 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:13:58 | INFO | === 完成，耗时 0.14s ===
+2026-11-30 21:14:29 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:14:29 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:14:29 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:14:29 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:14:29 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.7ms | ok
+2026-11-30 21:14:29 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:14:29 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:14:29 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 21:14:29 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:14:30 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 21:14:30 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:14:30 | INFO | === 完成，耗时 0.13s ===
+2026-11-30 21:18:03 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:18:03 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:18:03 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:18:03 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:18:03 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.6ms | ok
+2026-11-30 21:18:03 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:18:03 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:18:03 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 21:18:03 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:18:03 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 21:18:03 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:18:03 | INFO | === 完成，耗时 0.13s ===
+2026-11-30 21:20:04 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:20:04 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:20:04 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:20:04 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:20:04 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.4ms | ok
+2026-11-30 21:20:04 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:20:04 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:20:04 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 21:20:04 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:20:04 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 21:20:04 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:20:04 | INFO | === 完成，耗时 0.13s ===
+2026-11-30 21:31:34 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:31:34 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:31:34 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:31:34 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:31:34 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.7ms | ok
+2026-11-30 21:31:34 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.3ms | ok
+2026-11-30 21:31:34 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:31:34 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 21:31:34 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:31:34 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 21:31:34 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:31:34 | INFO | === 完成，耗时 0.13s ===
+2026-11-30 21:32:48 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:32:48 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:32:48 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:32:48 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:32:48 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.7ms | ok
+2026-11-30 21:32:48 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 21:32:48 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:32:48 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 21:32:48 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:32:49 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 21:32:49 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:32:49 | INFO | === 完成，耗时 0.14s ===
+2026-11-30 21:33:18 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:33:18 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:33:18 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:33:18 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:33:18 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.8ms | ok
+2026-11-30 21:33:18 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:33:18 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:33:18 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 21:33:18 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:33:18 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 21:33:18 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:33:18 | INFO | === 完成，耗时 0.15s ===
+2026-11-30 21:35:00 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:35:00 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:35:00 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:35:00 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:35:00 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.7ms | ok
+2026-11-30 21:35:00 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.3ms | ok
+2026-11-30 21:35:00 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:35:00 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 21:35:00 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:35:00 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 21:35:00 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:35:00 | INFO | === 完成，耗时 0.15s ===
+2026-11-30 21:35:48 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:35:48 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:35:48 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:35:48 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:35:48 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 6.3ms | ok
+2026-11-30 21:35:48 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:35:48 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:35:48 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 21:35:48 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:35:48 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 21:35:48 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:35:48 | INFO | === 完成，耗时 0.18s ===
+2026-11-30 21:49:31 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:49:31 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:49:31 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:49:31 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:49:31 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 6.7ms | ok
+2026-11-30 21:49:31 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.3ms | ok
+2026-11-30 21:49:31 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.3ms | ok
+2026-11-30 21:49:31 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 21:49:31 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:49:31 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 21:49:31 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:49:31 | INFO | === 完成，耗时 0.18s ===
+2026-11-30 21:51:26 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:51:26 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 21:51:26 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:51:26 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 21:51:26 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.8ms | ok
+2026-11-30 21:51:26 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:51:26 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 21:51:26 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 21:51:26 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:51:26 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 21:51:26 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:51:26 | INFO | === 完成，耗时 0.14s ===
+2026-11-30 22:57:07 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 22:57:07 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 22:57:07 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 22:57:07 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 22:57:07 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 10.3ms | ok
+2026-11-30 22:57:07 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 9.4ms | ok
+2026-11-30 22:57:07 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 5.3ms | ok
+2026-11-30 22:57:07 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 22:57:07 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 22:57:07 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 22:57:07 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 22:57:07 | INFO | === 完成，耗时 0.16s ===
+2026-11-30 23:25:54 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:25:54 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 23:25:54 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:25:54 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 23:25:54 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.6ms | ok
+2026-11-30 23:25:54 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 6.7ms | ok
+2026-11-30 23:25:54 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 6.9ms | ok
+2026-11-30 23:25:54 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 23:25:54 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:25:54 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 23:25:54 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 23:25:54 | INFO | === 完成，耗时 0.17s ===
+2026-11-30 23:29:14 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:29:14 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 23:29:14 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:29:14 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 23:29:14 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.1ms | ok
+2026-11-30 23:29:14 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 23:29:14 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 23:29:14 | INFO | [FR-3] 档案生成完成，共 13 个有值字段 -> company_profile.json
+2026-11-30 23:29:14 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:29:14 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 23:29:14 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 23:29:14 | INFO | === 完成，耗时 0.14s ===
+2026-11-30 23:47:04 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:47:04 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 23:47:04 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:47:04 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 23:47:04 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 13.6ms | ok
+2026-11-30 23:47:04 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 7.1ms | ok
+2026-11-30 23:47:04 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 5.5ms | ok
+2026-11-30 23:47:04 | INFO | [FR-3] 档案生成完成，共 18 个有值档案字段（含地址子项） -> company_profile.json
+2026-11-30 23:47:04 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:47:04 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 23:47:04 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 23:47:04 | INFO | === 完成，耗时 0.15s ===
+2026-11-30 23:48:50 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:48:50 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-11-30 23:48:50 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:48:50 | INFO | [FR-1] 发现 3 份文件
+2026-11-30 23:48:50 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 5.6ms | ok
+2026-11-30 23:48:50 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 23:48:50 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 0.2ms | ok
+2026-11-30 23:48:50 | INFO | [FR-3] 档案生成完成，共 18 个有值档案字段（含地址子项） -> company_profile.json
+2026-11-30 23:48:50 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:48:50 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-11-30 23:48:50 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 23:48:50 | INFO | === 完成，耗时 0.15s ===
+2026-12-01 20:53:28 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-12-01 20:53:28 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-12-01 20:53:28 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-12-01 20:53:28 | INFO | [FR-1] 发现 3 份文件
+2026-12-01 20:53:28 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 12.5ms | ok
+2026-12-01 20:53:28 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 6.6ms | ok
+2026-12-01 20:53:28 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 7.6ms | ok
+2026-12-01 20:53:28 | INFO | [FR-3] 档案生成完成，共 18 个有值档案字段（含地址子项） -> company_profile.json
+2026-12-01 20:53:28 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-12-01 20:53:28 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-12-01 20:53:28 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-12-01 20:53:28 | INFO | === 完成，耗时 0.15s ===
+2026-12-02 13:04:00 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-12-02 13:04:00 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\nasty_package
+2026-12-02 13:04:00 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-12-02 13:04:00 | INFO | [FR-1] 发现 3 份文件
+2026-12-02 13:04:00 | INFO | [FR-1] filing.pdf | 类型=pdf | 解析=text_pdf | 11.5ms | ok
+2026-12-02 13:04:00 | INFO | [FR-1] id.txt | 类型=text | 解析=plain_text | 7.1ms | ok
+2026-12-02 13:04:00 | INFO | [FR-1] tel.txt | 类型=text | 解析=plain_text | 4.2ms | ok
+2026-12-02 13:04:00 | INFO | [FR-3] 档案生成完成，共 18 个有值档案字段（含地址子项） -> company_profile.json
+2026-12-02 13:04:00 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-12-02 13:04:00 | INFO | [FR-5] 写入 22/166 个字段，留空 144 个
+2026-12-02 13:04:00 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-12-02 13:04:00 | INFO | === 完成，耗时 0.16s ===

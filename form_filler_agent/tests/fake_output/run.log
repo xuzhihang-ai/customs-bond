@@ -1,0 +1,336 @@
+2026-11-30 20:36:17 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 20:36:17 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 20:36:17 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 20:36:17 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 20:36:17 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 6.9ms | ok
+2026-11-30 20:36:17 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 20:36:17 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 2.0ms | ok
+2026-11-30 20:36:17 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 1.7ms | ok
+2026-11-30 20:36:17 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 20:36:17 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 20:36:17 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 20:36:17 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 20:36:17 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 20:36:17 | INFO | === 完成，耗时 0.15s ===
+2026-11-30 20:37:11 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 20:37:11 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 20:37:11 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 20:37:11 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 20:37:11 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 6.3ms | ok
+2026-11-30 20:37:11 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 20:37:11 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 1.7ms | ok
+2026-11-30 20:37:11 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 1.4ms | ok
+2026-11-30 20:37:11 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 20:37:11 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 20:37:11 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 20:37:11 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 20:37:11 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 20:37:11 | INFO | === 完成，耗时 0.16s ===
+2026-11-30 20:37:22 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 20:37:22 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 20:37:22 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 20:37:22 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 20:37:22 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 6.6ms | ok
+2026-11-30 20:37:22 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 0.5ms | ok
+2026-11-30 20:37:22 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 1.8ms | ok
+2026-11-30 20:37:22 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 1.6ms | ok
+2026-11-30 20:37:22 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 20:37:22 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 20:37:22 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 20:37:22 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 20:37:22 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 20:37:22 | INFO | === 完成，耗时 0.16s ===
+2026-11-30 20:37:52 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 20:37:52 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 20:37:52 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 20:37:52 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 20:37:52 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 6.2ms | ok
+2026-11-30 20:37:52 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 20:37:52 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 1.9ms | ok
+2026-11-30 20:37:52 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 1.6ms | ok
+2026-11-30 20:37:52 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 0.4ms | ok
+2026-11-30 20:37:52 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 20:37:52 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 20:37:52 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 20:37:52 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 20:37:52 | INFO | === 完成，耗时 0.15s ===
+2026-11-30 21:04:55 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:04:55 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:04:55 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:04:55 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:04:55 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 15.5ms | ok
+2026-11-30 21:04:55 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 5.1ms | ok
+2026-11-30 21:04:55 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 7.4ms | ok
+2026-11-30 21:04:55 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 8.0ms | ok
+2026-11-30 21:04:55 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 4.4ms | ok
+2026-11-30 21:04:55 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:04:55 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:04:55 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:04:55 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:04:55 | INFO | === 完成，耗时 0.16s ===
+2026-11-30 21:08:57 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:08:57 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:08:57 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:08:57 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:08:57 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 14.3ms | ok
+2026-11-30 21:08:57 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.5ms | ok
+2026-11-30 21:08:57 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 11.6ms | ok
+2026-11-30 21:08:57 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 10.1ms | ok
+2026-11-30 21:08:57 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.2ms | ok
+2026-11-30 21:08:57 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:08:57 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:08:57 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:08:57 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:08:57 | INFO | === 完成，耗时 0.16s ===
+2026-11-30 21:13:56 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:13:56 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:13:56 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:13:56 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:13:56 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 14.7ms | ok
+2026-11-30 21:13:56 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.2ms | ok
+2026-11-30 21:13:56 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 9.8ms | ok
+2026-11-30 21:13:56 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 7.5ms | ok
+2026-11-30 21:13:56 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.1ms | ok
+2026-11-30 21:13:56 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:13:56 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:13:56 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:13:56 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:13:56 | INFO | === 完成，耗时 0.16s ===
+2026-11-30 21:14:28 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:14:28 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:14:28 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:14:28 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:14:28 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 16.9ms | ok
+2026-11-30 21:14:28 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.2ms | ok
+2026-11-30 21:14:28 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 11.1ms | ok
+2026-11-30 21:14:28 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 10.9ms | ok
+2026-11-30 21:14:28 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.4ms | ok
+2026-11-30 21:14:28 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:14:28 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:14:28 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:14:28 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:14:28 | INFO | === 完成，耗时 0.17s ===
+2026-11-30 21:18:01 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:18:01 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:18:01 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:18:01 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:18:01 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 14.7ms | ok
+2026-11-30 21:18:01 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 0.9ms | ok
+2026-11-30 21:18:01 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 11.6ms | ok
+2026-11-30 21:18:01 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 9.1ms | ok
+2026-11-30 21:18:01 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.1ms | ok
+2026-11-30 21:18:01 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:18:01 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:18:01 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:18:01 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:18:01 | INFO | === 完成，耗时 0.16s ===
+2026-11-30 21:20:02 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:20:02 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:20:02 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:20:02 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:20:02 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 11.8ms | ok
+2026-11-30 21:20:02 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.3ms | ok
+2026-11-30 21:20:02 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 7.5ms | ok
+2026-11-30 21:20:02 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 13.2ms | ok
+2026-11-30 21:20:02 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 6.6ms | ok
+2026-11-30 21:20:02 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:20:02 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:20:03 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:20:03 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:20:03 | INFO | === 完成，耗时 0.16s ===
+2026-11-30 21:31:33 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:31:33 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:31:33 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:31:33 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:31:33 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 15.7ms | ok
+2026-11-30 21:31:33 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.1ms | ok
+2026-11-30 21:31:33 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 11.2ms | ok
+2026-11-30 21:31:33 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 10.8ms | ok
+2026-11-30 21:31:33 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.2ms | ok
+2026-11-30 21:31:33 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:31:33 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:31:33 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:31:33 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:31:33 | INFO | === 完成，耗时 0.17s ===
+2026-11-30 21:32:47 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:32:47 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:32:47 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:32:47 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:32:47 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 16.8ms | ok
+2026-11-30 21:32:47 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.4ms | ok
+2026-11-30 21:32:47 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 10.8ms | ok
+2026-11-30 21:32:47 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 11.8ms | ok
+2026-11-30 21:32:47 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 2.0ms | ok
+2026-11-30 21:32:47 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:32:47 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:32:47 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:32:47 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:32:47 | INFO | === 完成，耗时 0.18s ===
+2026-11-30 21:33:16 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:33:16 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:33:16 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:33:16 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:33:16 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 14.3ms | ok
+2026-11-30 21:33:16 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.0ms | ok
+2026-11-30 21:33:16 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 7.5ms | ok
+2026-11-30 21:33:16 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 6.5ms | ok
+2026-11-30 21:33:16 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.0ms | ok
+2026-11-30 21:33:16 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:33:16 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:33:16 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:33:16 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:33:16 | INFO | === 完成，耗时 0.16s ===
+2026-11-30 21:34:58 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:34:58 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:34:58 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:34:58 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:34:58 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 16.4ms | ok
+2026-11-30 21:34:58 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.6ms | ok
+2026-11-30 21:34:58 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 11.2ms | ok
+2026-11-30 21:34:58 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 12.1ms | ok
+2026-11-30 21:34:58 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.6ms | ok
+2026-11-30 21:34:58 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:34:58 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:34:58 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:34:58 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:34:58 | INFO | === 完成，耗时 0.2s ===
+2026-11-30 21:35:46 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:35:46 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:35:46 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:35:46 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:35:46 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 15.4ms | ok
+2026-11-30 21:35:46 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.1ms | ok
+2026-11-30 21:35:46 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 11.5ms | ok
+2026-11-30 21:35:46 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 10.9ms | ok
+2026-11-30 21:35:46 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.5ms | ok
+2026-11-30 21:35:46 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:35:46 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:35:46 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:35:46 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:35:46 | INFO | === 完成，耗时 0.17s ===
+2026-11-30 21:49:29 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:49:29 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:49:29 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:49:29 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:49:29 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 18.8ms | ok
+2026-11-30 21:49:29 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.4ms | ok
+2026-11-30 21:49:29 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 10.5ms | ok
+2026-11-30 21:49:29 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 12.0ms | ok
+2026-11-30 21:49:29 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.6ms | ok
+2026-11-30 21:49:29 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:49:29 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:49:29 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:49:29 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:49:29 | INFO | === 完成，耗时 0.28s ===
+2026-11-30 21:51:24 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 21:51:24 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 21:51:24 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 21:51:24 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 21:51:24 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 11.5ms | ok
+2026-11-30 21:51:24 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 0.9ms | ok
+2026-11-30 21:51:24 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 7.3ms | ok
+2026-11-30 21:51:24 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 14.7ms | ok
+2026-11-30 21:51:24 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.4ms | ok
+2026-11-30 21:51:24 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 21:51:24 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 21:51:24 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 21:51:24 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 21:51:24 | INFO | === 完成，耗时 0.18s ===
+2026-11-30 22:57:05 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 22:57:05 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 22:57:05 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 22:57:05 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 22:57:05 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 13.0ms | ok
+2026-11-30 22:57:05 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 8.3ms | ok
+2026-11-30 22:57:05 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 9.5ms | ok
+2026-11-30 22:57:05 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 8.6ms | ok
+2026-11-30 22:57:05 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 6.9ms | ok
+2026-11-30 22:57:05 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 22:57:05 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 22:57:05 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 22:57:05 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 22:57:05 | INFO | === 完成，耗时 0.19s ===
+2026-11-30 23:25:52 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:25:52 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 23:25:52 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:25:52 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 23:25:52 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 14.7ms | ok
+2026-11-30 23:25:52 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 8.3ms | ok
+2026-11-30 23:25:52 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 8.7ms | ok
+2026-11-30 23:25:52 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 10.0ms | ok
+2026-11-30 23:25:52 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 5.4ms | ok
+2026-11-30 23:25:52 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 23:25:52 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:25:52 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 23:25:52 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 23:25:52 | INFO | === 完成，耗时 0.18s ===
+2026-11-30 23:29:12 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:29:12 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 23:29:12 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:29:12 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 23:29:12 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 13.7ms | ok
+2026-11-30 23:29:12 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.1ms | ok
+2026-11-30 23:29:12 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 10.3ms | ok
+2026-11-30 23:29:12 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 10.0ms | ok
+2026-11-30 23:29:12 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.0ms | ok
+2026-11-30 23:29:12 | INFO | [FR-3] 档案生成完成，共 19 个有值字段 -> company_profile.json
+2026-11-30 23:29:12 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:29:12 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 23:29:12 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 23:29:12 | INFO | === 完成，耗时 0.17s ===
+2026-11-30 23:47:02 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:47:02 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 23:47:02 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:47:02 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 23:47:02 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 15.0ms | ok
+2026-11-30 23:47:02 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 6.9ms | ok
+2026-11-30 23:47:02 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 8.7ms | ok
+2026-11-30 23:47:02 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 10.0ms | ok
+2026-11-30 23:47:02 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 6.7ms | ok
+2026-11-30 23:47:02 | INFO | [FR-3] 档案生成完成，共 24 个有值档案字段（含地址子项） -> company_profile.json
+2026-11-30 23:47:02 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:47:02 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 23:47:02 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 23:47:02 | INFO | === 完成，耗时 0.18s ===
+2026-11-30 23:48:48 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:48:48 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-11-30 23:48:48 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:48:48 | INFO | [FR-1] 发现 5 份文件
+2026-11-30 23:48:48 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 11.5ms | ok
+2026-11-30 23:48:48 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 1.2ms | ok
+2026-11-30 23:48:48 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 7.6ms | ok
+2026-11-30 23:48:48 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 6.8ms | ok
+2026-11-30 23:48:48 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 1.0ms | ok
+2026-11-30 23:48:48 | INFO | [FR-3] 档案生成完成，共 24 个有值档案字段（含地址子项） -> company_profile.json
+2026-11-30 23:48:48 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:48:48 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-11-30 23:48:48 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-11-30 23:48:48 | INFO | === 完成，耗时 0.17s ===
+2026-12-01 20:53:26 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-12-01 20:53:26 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-12-01 20:53:26 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-12-01 20:53:26 | INFO | [FR-1] 发现 5 份文件
+2026-12-01 20:53:26 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 11.4ms | ok
+2026-12-01 20:53:26 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 4.5ms | ok
+2026-12-01 20:53:26 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 6.9ms | ok
+2026-12-01 20:53:26 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 6.6ms | ok
+2026-12-01 20:53:26 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 4.3ms | ok
+2026-12-01 20:53:26 | INFO | [FR-3] 档案生成完成，共 24 个有值档案字段（含地址子项） -> company_profile.json
+2026-12-01 20:53:26 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-12-01 20:53:26 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-12-01 20:53:26 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-12-01 20:53:26 | INFO | === 完成，耗时 0.16s ===
+2026-12-02 13:03:58 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-12-02 13:03:58 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\fake_package
+2026-12-02 13:03:58 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-12-02 13:03:58 | INFO | [FR-1] 发现 5 份文件
+2026-12-02 13:03:58 | INFO | [FR-1] Northwind Harbor Trading LLC——EIN.pdf | 类型=pdf | 解析=text_pdf | 15.9ms | ok
+2026-12-02 13:03:58 | INFO | [FR-1] Northwind Harbor Trading LLC——SSN.txt | 类型=text | 解析=plain_text | 6.4ms | ok
+2026-12-02 13:03:58 | INFO | [FR-1] Northwind Harbor Trading LLC——公司章程.pdf | 类型=pdf | 解析=text_pdf | 8.5ms | ok
+2026-12-02 13:03:58 | INFO | [FR-1] Northwind Harbor Trading LLC——申请通知书.pdf | 类型=pdf | 解析=text_pdf | 10.4ms | ok
+2026-12-02 13:03:58 | INFO | [FR-1] 邮箱电话.txt | 类型=text | 解析=plain_text | 6.7ms | ok
+2026-12-02 13:03:58 | INFO | [FR-3] 档案生成完成，共 24 个有值档案字段（含地址子项） -> company_profile.json
+2026-12-02 13:03:58 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-12-02 13:03:58 | INFO | [FR-5] 写入 30/166 个字段，留空 136 个
+2026-12-02 13:03:58 | INFO | [FR-6] 敏感字段已掩码: ['b013']
+2026-12-02 13:03:58 | INFO | === 完成，耗时 0.18s ===

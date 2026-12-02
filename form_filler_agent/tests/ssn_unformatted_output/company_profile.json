@@ -1,0 +1,127 @@
+{
+  "company": {
+    "legal_name": null,
+    "entity_type": null,
+    "registration_number": null,
+    "formation_date": null,
+    "formation": null,
+    "ein": null,
+    "address": {
+      "street": null,
+      "city_state_zip": null,
+      "zip": null,
+      "country": null,
+      "type": null
+    },
+    "import_role": {
+      "value": "Importer",
+      "source": {
+        "file": "Customs_Bond_Client_Application_Fillable.pdf",
+        "locator": "field label 'Business / import role (Importer / Broker / Warehouse / Carrier / Other)'"
+      },
+      "confidence": 0.9,
+      "note": "application scenario (customs bond client application = importer); not stated in the package"
+    },
+    "nonresident_importer": {
+      "value": null,
+      "source": null,
+      "confidence": 0.85,
+      "derived": true,
+      "note": "unknown domestic entity -> not nonresident"
+    },
+    "confirms_truthful": {
+      "value": "Yes",
+      "source": {
+        "file": "Customs_Bond_Client_Application_Fillable.pdf",
+        "locator": "field label 'Applicant confirms answers truthful, estimates reasonable? (Yes/No)'"
+      },
+      "confidence": 0.6,
+      "note": "requires client confirmation; demo assumes yes"
+    }
+  },
+  "person": {
+    "full_name": {
+      "value": "JANE DOE",
+      "source": {
+        "file": "id.txt",
+        "locator": "line 1-2"
+      },
+      "confidence": 0.93
+    },
+    "title": {
+      "value": null,
+      "source": null,
+      "confidence": 0.0
+    },
+    "authority_basis": {
+      "value": null,
+      "source": null,
+      "confidence": 0.8,
+      "derived": true,
+      "note": "signer is the entity's sole member/manager, i.e. a company officer"
+    },
+    "owner_label": {
+      "value": "JANE DOE",
+      "source": {
+        "file": "id.txt",
+        "locator": "line 1-2"
+      },
+      "confidence": 0.9
+    },
+    "ownership": {
+      "value": null,
+      "source": null,
+      "confidence": 0.75,
+      "derived": true,
+      "note": "single member -> 100% (derived, flagged)"
+    },
+    "ssn": {
+      "value": "***-**-6789",
+      "source": {
+        "file": "id.txt",
+        "locator": "line 1-N"
+      },
+      "confidence": 0.99,
+      "masked": true
+    }
+  },
+  "contact": {
+    "email": null,
+    "phone": null
+  },
+  "documents": {
+    "articles_of_organization": {
+      "value": null,
+      "source": {
+        "file": "n/a",
+        "locator": "file presence"
+      },
+      "confidence": 0.0
+    },
+    "ein_proof": {
+      "value": null,
+      "source": {
+        "file": "n/a",
+        "locator": "file presence"
+      },
+      "confidence": 0.0
+    },
+    "address_proof": {
+      "value": null,
+      "source": {
+        "file": "n/a",
+        "locator": "file presence"
+      },
+      "confidence": 0.0
+    }
+  },
+  "_runtime": {
+    "today": "2026-12-02",
+    "today_display": "12/02/2026"
+  },
+  "_meta": {
+    "extractor": "label+regex v2 (generic)",
+    "ocr_engine": "unavailable",
+    "generated_at": "2026-12-02"
+  }
+}

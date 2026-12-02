@@ -1,0 +1,60 @@
+2026-11-30 23:25:56 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:25:56 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\blank_pdf
+2026-11-30 23:25:56 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:25:56 | INFO | [FR-1] 发现 1 份文件
+2026-11-30 23:25:56 | INFO | [FR-1] blank.pdf | 类型=pdf | 解析=ocr/skipped(no-engine) | 18.2ms | skipped
+2026-11-30 23:25:56 | INFO | [FR-3] 档案生成完成，共 2 个有值字段 -> company_profile.json
+2026-11-30 23:25:56 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:25:56 | INFO | [FR-5] 写入 3/166 个字段，留空 163 个
+2026-11-30 23:25:56 | INFO | [FR-6] 敏感字段已掩码: []
+2026-11-30 23:25:56 | INFO | === 完成，耗时 0.21s ===
+2026-11-30 23:29:15 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:29:15 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\blank_pdf
+2026-11-30 23:29:15 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:29:15 | INFO | [FR-1] 发现 1 份文件
+2026-11-30 23:29:15 | INFO | [FR-1] blank.pdf | 类型=pdf | 解析=ocr/skipped(no-engine) | 9.0ms | skipped
+2026-11-30 23:29:15 | INFO | [FR-3] 档案生成完成，共 2 个有值字段 -> company_profile.json
+2026-11-30 23:29:15 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:29:15 | INFO | [FR-5] 写入 3/166 个字段，留空 163 个
+2026-11-30 23:29:15 | INFO | [FR-6] 敏感字段已掩码: []
+2026-11-30 23:29:15 | INFO | === 完成，耗时 0.14s ===
+2026-11-30 23:47:05 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:47:05 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\blank_pdf
+2026-11-30 23:47:05 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:47:05 | INFO | [FR-1] 发现 1 份文件
+2026-11-30 23:47:05 | INFO | [FR-1] blank.pdf | 类型=pdf | 解析=ocr/skipped(no-engine) | 7.3ms | skipped
+2026-11-30 23:47:05 | INFO | [FR-3] 档案生成完成，共 2 个有值档案字段（含地址子项） -> company_profile.json
+2026-11-30 23:47:05 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:47:05 | INFO | [FR-5] 写入 3/166 个字段，留空 163 个
+2026-11-30 23:47:05 | INFO | [FR-6] 敏感字段已掩码: []
+2026-11-30 23:47:05 | INFO | === 完成，耗时 0.14s ===
+2026-11-30 23:48:51 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-11-30 23:48:51 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\blank_pdf
+2026-11-30 23:48:51 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-11-30 23:48:51 | INFO | [FR-1] 发现 1 份文件
+2026-11-30 23:48:51 | INFO | [FR-1] blank.pdf | 类型=pdf | 解析=ocr/skipped(no-engine) | 6.6ms | skipped
+2026-11-30 23:48:51 | INFO | [FR-3] 档案生成完成，共 2 个有值档案字段（含地址子项） -> company_profile.json
+2026-11-30 23:48:51 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-11-30 23:48:51 | INFO | [FR-5] 写入 3/166 个字段，留空 163 个
+2026-11-30 23:48:51 | INFO | [FR-6] 敏感字段已掩码: []
+2026-11-30 23:48:51 | INFO | === 完成，耗时 0.14s ===
+2026-12-01 20:53:29 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-12-01 20:53:29 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\blank_pdf
+2026-12-01 20:53:29 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-12-01 20:53:29 | INFO | [FR-1] 发现 1 份文件
+2026-12-01 20:53:29 | INFO | [FR-1] blank.pdf | 类型=pdf | 解析=ocr/skipped(no-engine) | 10.4ms | skipped
+2026-12-01 20:53:29 | INFO | [FR-3] 档案生成完成，共 2 个有值档案字段（含地址子项） -> company_profile.json
+2026-12-01 20:53:29 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-12-01 20:53:29 | INFO | [FR-5] 写入 3/166 个字段，留空 163 个
+2026-12-01 20:53:29 | INFO | [FR-6] 敏感字段已掩码: []
+2026-12-01 20:53:29 | INFO | === 完成，耗时 0.14s ===
+2026-12-02 13:04:01 | INFO | === Customs Bond 填表 Agent 启动 ===
+2026-12-02 13:04:01 | INFO | 资料包: C:\Users\Lenovo\Desktop\Customs_Bond\form_filler_agent\tests\blank_pdf
+2026-12-02 13:04:01 | INFO | 模板:   C:\Users\Lenovo\Desktop\Customs_Bond\Customs_Bond_Client_Application_Fillable.pdf
+2026-12-02 13:04:01 | INFO | [FR-1] 发现 1 份文件
+2026-12-02 13:04:01 | INFO | [FR-1] blank.pdf | 类型=pdf | 解析=ocr/skipped(no-engine) | 10.1ms | skipped
+2026-12-02 13:04:01 | INFO | [FR-3] 档案生成完成，共 2 个有值档案字段（含地址子项） -> company_profile.json
+2026-12-02 13:04:01 | INFO | [FR-4] 载入映射配置 31 条规则
+2026-12-02 13:04:01 | INFO | [FR-5] 写入 3/166 个字段，留空 163 个
+2026-12-02 13:04:01 | INFO | [FR-6] 敏感字段已掩码: []
+2026-12-02 13:04:01 | INFO | === 完成，耗时 0.14s ===

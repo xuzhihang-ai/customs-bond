@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "description": "字段映射配置：field_id -> 档案路径 -> 转换规则。不硬编码在代码中。",
+  "derived_rules": {
+    "cbp_importer_from_ein": "EIN 去掉连字符后追加 '00'",
+    "years_in_business": "填表年份 - 成立年份",
+    "single_member_ownership": "章程载明 One Manager / Sole Member，推定 100% 持股"
+  },
+  "fields": {
+    "b001": {"path": "company.legal_name", "transform": "upper", "maxlen": 80},
+    "b003": {"path": "company.entity_type", "transform": "upper", "maxlen": 60},
+    "b004": {"path": "company.formation", "transform": "formation_place", "maxlen": 40},
+    "b005": {"path": "company.registration_number", "transform": "none", "maxlen": 30},
+    "b006": {"path": "company.formation_date", "transform": "iso_date", "maxlen": 20},
+    "b007": {"path": "company.formation_date", "transform": "years_in_business", "maxlen": 10, "derived": true},
+    "b009": {"path": "company.import_role", "transform": "upper", "maxlen": 30},
+    "b010": {"path": "company.ein", "transform": "none", "maxlen": 20},
+    "b011": {"path": "company.ein", "transform": "cbp_importer_from_ein", "maxlen": 30, "derived": true},
+    "b013": {"path": "person.ssn", "transform": "mask_ssn", "maxlen": 20},
+    "b017": {"path": "company.address.street", "transform": "upper", "maxlen": 60},
+    "b019": {"path": "company.address", "transform": "city_state_zip_country", "maxlen": 80},
+    "b020": {"path": "company.address.type", "transform": "upper", "maxlen": 20},
+    "b022": {"path": "company.address.country", "transform": "upper", "maxlen": 30},
+    "b023": {"path": "company.nonresident_importer", "transform": "upper", "maxlen": 10},
+    "c001": {"path": "person.full_name", "transform": "upper", "maxlen": 60},
+    "c002": {"path": "person.title", "transform": "upper", "maxlen": 40},
+    "c003": {"path": "contact.email", "transform": "none", "maxlen": 60},
+    "c004": {"path": "contact.phone", "transform": "none", "maxlen": 25},
+    "c006": {"path": "person.full_name", "transform": "upper", "maxlen": 60},
+    "c007": {"path": "person.title", "transform": "upper", "maxlen": 40},
+    "c008": {"path": "person.authority_basis", "transform": "none", "maxlen": 60},
+    "c009": {"path": "person.owner_label", "transform": "upper", "maxlen": 80},
+    "c010": {"path": "person.ownership", "transform": "none", "maxlen": 20, "derived": true},
+    "j001": {"path": "documents.articles_of_organization", "transform": "yes_no", "maxlen": 10},
+    "j002": {"path": "documents.ein_proof", "transform": "yes_no", "maxlen": 10},
+    "j005": {"path": "documents.address_proof", "transform": "yes_no", "maxlen": 10},
+    "j010": {"path": "company.confirms_truthful", "transform": "yes_no", "maxlen": 10},
+    "j011": {"path": "person.owner_label", "transform": "upper", "maxlen": 80},
+    "j012": {"path": "_runtime.today", "transform": "none", "maxlen": 20},
+    "j013": {"path": "person.full_name", "transform": "upper", "maxlen": 60}
+  },
+  "empty_reason_rules": {
+    "_comment": "未填字段原因（文档 FR-6 三类）。按 PDF 章节 + 字段语义归类，未命中默认资料缺失。",
+    "data_missing": {
+      "label": "资料缺失",
+      "fields": ["b002", "b008", "b018", "c005", "c020"]
+    },
+    "needs_client": {
+      "label": "需客户确认",
+      "sections": ["a", "d", "e", "f", "g", "h"],
+      "fields": ["b012", "b014", "b015", "b016", "c014", "c015", "c017", "c018", "c019",
+                 "j003", "j004", "j006", "j007", "j008", "j009", "j014"]
+    },
+    "not_applicable": {
+      "label": "不适用",
+      "fields": ["b021", "b024", "b025", "c011", "c012", "c013", "c016",
+                 "i001", "i002", "i003", "i004", "i005", "i006", "i007", "i008", "i009"]
+    }
+  }
+}

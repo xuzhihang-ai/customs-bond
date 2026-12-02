@@ -1,0 +1,869 @@
+{
+  "total_empty": 144,
+  "fields": [
+    {
+      "field_id": "a001",
+      "page": 1,
+      "label": "Service requested / 申请服务 (New / Replace / Increase / Renewal / Other)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "a002",
+      "page": 1,
+      "label": "Bond coverage / 类型 (Continuous / Single Transaction)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "a003",
+      "page": 1,
+      "label": "Activity code / 活动类别 (1 Importer / 1A Drawback / 2 Custodian / 3 Carrier / 3A / 4 FTZ / 11",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "a004",
+      "page": 1,
+      "label": "Requested bond limit (USD) / 申请保额 ($)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "a005",
+      "page": 1,
+      "label": "Aggregated bond amount, if relevant / 合计保额 ($)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "a006",
+      "page": 1,
+      "label": "Effective date requested (YYYY-MM-DD) / 期望生效日期",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "a007",
+      "page": 1,
+      "label": "CBP insufficiency notice? (Yes/No), date / 是否收到海关保额不足通知",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "a008",
+      "page": 1,
+      "label": "Existing bond number / 当前保单编号",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "a009",
+      "page": 1,
+      "label": "Current surety company / 当前担保保险公司",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "a010",
+      "page": 1,
+      "label": "Current bond amount (USD) / 现有保额",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "a011",
+      "page": 1,
+      "label": "Current bond effective / termination date / 当前保单起止日期",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "a012",
+      "page": 1,
+      "label": "Reason for replacement or new bond / 新购或更换原因",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "b002",
+      "page": 1,
+      "label": "DBA / trade name / division / 商号或别名（如无填 None）",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "b008",
+      "page": 2,
+      "label": "Business activity or industry / 主要经营业务",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "b010",
+      "page": 2,
+      "label": "EIN / FEIN / 公司联邦税号",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "b011",
+      "page": 2,
+      "label": "CBP importer number (if different) / 海关进口商编码",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "b012",
+      "page": 2,
+      "label": "Prior importer number / 旧进口商编码（如有）",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "b014",
+      "page": 2,
+      "label": "Has an importer record / CBP Form 5106 been filed? (Y/N/Unsure)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "b015",
+      "page": 2,
+      "label": "5106 filing or update requested / 是否需要5106新备案或变更",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "b016",
+      "page": 2,
+      "label": "CBP 5106 trade name / 5106登记商号（如适用）",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "b018",
+      "page": 2,
+      "label": "Suite / unit / floor / 门牌单元",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "b021",
+      "page": 3,
+      "label": "Mailing address (if different) / 邮寄地址",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "b024",
+      "page": 3,
+      "label": "U.S. service of process name and address, if foreign / 非居民美国送达代理",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "b025",
+      "page": 3,
+      "label": "Parent company / affiliated companies / 母公司和关联公司（如有）",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "c002",
+      "page": 3,
+      "label": "Primary contact title / 职务",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "c005",
+      "page": 3,
+      "label": "Company main phone and website / 公司电话及网站",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "c007",
+      "page": 3,
+      "label": "Authorized signer title / 身份职务 (Member / Manager / President / etc.)",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "c008",
+      "page": 3,
+      "label": "Signer authority basis / 签字授权依据（公司职务或授权决议）",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "c010",
+      "page": 3,
+      "label": "Owner #1 % ownership and address / 股东1持股比例和住址",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "c011",
+      "page": 4,
+      "label": "Owner #2 full legal name, title / 股东2姓名及职务",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "c012",
+      "page": 4,
+      "label": "Owner #2 % ownership and address / 股东2持股比例和住址",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "c013",
+      "page": 4,
+      "label": "Other owners, partners, officers / 其他股东或合伙人（可附清单）",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "c014",
+      "page": 4,
+      "label": "Co-principals on bond? (Y/N) / 有无共同主债务人",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "c015",
+      "page": 4,
+      "label": "Co-principal legal name, EIN, relationship / 共同主债务人名称税号和关联关系",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "c016",
+      "page": 4,
+      "label": "Other divisions/trade names + EIN suffix / 其他分支、商号及后缀",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "c017",
+      "page": 4,
+      "label": "Claim notice contact name, title, email, phone / 索赔联系人员",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "c018",
+      "page": 4,
+      "label": "Personal guarantor or indemnitor expected? (Y/N/Unknown) / 是否涉及个人担保",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "c019",
+      "page": 4,
+      "label": "Guarantor name and contact (details provided securely) / 担保人姓名联系方式",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "c020",
+      "page": 4,
+      "label": "Owner / operator years of relevant trade experience / 经营负责人从业年数",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "d001",
+      "page": 4,
+      "label": "Primary merchandise / 主要进口产品类别",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d002",
+      "page": 4,
+      "label": "Commodity 1: detailed description / 商品1具体描述",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d003",
+      "page": 4,
+      "label": "Commodity 1: HTS/HTSUS tariff code / 商品1的HTS税号",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d004",
+      "page": 4,
+      "label": "Commodity 1: country of origin / 商品1原产国",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d005",
+      "page": 4,
+      "label": "Commodity 1: estimated annual import value USD / 商品1预计年货值",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d006",
+      "page": 5,
+      "label": "Commodity 2: description / 商品2描述",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d007",
+      "page": 5,
+      "label": "Commodity 2: HTS / 商品2税号",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d008",
+      "page": 5,
+      "label": "Commodity 2: country of origin / 商品2原产国",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d009",
+      "page": 5,
+      "label": "Commodity 2: estimated annual value / 商品2预计年货值",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d010",
+      "page": 5,
+      "label": "Commodity 3: description / 商品3描述",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d011",
+      "page": 5,
+      "label": "Commodity 3: HTS / 商品3税号",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d012",
+      "page": 5,
+      "label": "Commodity 3: country of origin / 商品3原产国",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d013",
+      "page": 5,
+      "label": "Commodity 3: estimated annual value / 商品3预计年货值",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d014",
+      "page": 5,
+      "label": "Other merchandise / any special products / 其他商品或受监管商品",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d015",
+      "page": 5,
+      "label": "Top 3 countries of origin / 主要三个原产国",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d016",
+      "page": 5,
+      "label": "Shipment modes (Ocean / Air / Truck / Express / Other) / 运输方式",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d017",
+      "page": 5,
+      "label": "Estimated import frequency / 预计进口频率",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d018",
+      "page": 5,
+      "label": "Prior 12 months: total merchandise value (USD) / 过去12个月总货值",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d019",
+      "page": 5,
+      "label": "Next 12 months: estimated merchandise value (USD) / 未来12个月预计货值",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d020",
+      "page": 5,
+      "label": "Prior 12 months: duties / taxes / fees (USD) / 过去12个月税费",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d021",
+      "page": 5,
+      "label": "Next 12 months: estimated duties / taxes / fees (USD) / 未来12个月税费",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d022",
+      "page": 5,
+      "label": "Prior 12 months: import entry count / 过去12个月清关次数",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d023",
+      "page": 5,
+      "label": "Next 12 months: estimated entry count / 未来12个月预计清关次数",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d024",
+      "page": 6,
+      "label": "Prior 12 months: internal revenue excise taxes (USD) / 往年消费税",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d025",
+      "page": 6,
+      "label": "Next 12 months: internal revenue excise taxes (USD) / 预计消费税",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d026",
+      "page": 6,
+      "label": "Past year FOB value if different / 上年度FOB贸易额",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d027",
+      "page": 6,
+      "label": "Next year projected FOB value if different / 下年度预计FOB贸易额",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d028",
+      "page": 6,
+      "label": "Usual U.S. port(s) of entry / 常用进口口岸",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "d029",
+      "page": 6,
+      "label": "Importer of record / actual beneficial buyer / 实际进口商及最终买方",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e001",
+      "page": 6,
+      "label": "Import entry types (General / TIB / Warehouse / Auto / FDA / Ch.98 / GSP / AD/CVD)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e002",
+      "page": 6,
+      "label": "Duty payment timing (Entry / Entry Summary / PMS) / 关税支付时点",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e003",
+      "page": 6,
+      "label": "Payment method (ACH / Check / Statement / Broker) / 缴费方式",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e004",
+      "page": 6,
+      "label": "Periodic Monthly Statement (PMS) participation? (Y/N)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e005",
+      "page": 6,
+      "label": "Reconciliation program participation? (Y/N)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e006",
+      "page": 6,
+      "label": "Importer Security Filing (ISF) handled by (Self / Broker / Freight Forwarder / N/A)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e007",
+      "page": 6,
+      "label": "ISF type / unified filing and filing or vessel departure dates, if relevant",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e008",
+      "page": 6,
+      "label": "CTPAT certification or tier (Not certified / Tier 1 / 2 / 3)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e009",
+      "page": 6,
+      "label": "CBP ISA / Trusted Trader / other CBP programs / 其他海关合规项目",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e010",
+      "page": 6,
+      "label": "U.S. Virgin Islands import rider needed? (Y/N)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e011",
+      "page": 7,
+      "label": "Deferred excise tax for tobacco, spirits, or other items? (Y/N)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e012",
+      "page": 7,
+      "label": "FDA-regulated merchandise? (Y/N); automatic detention? (Y/N); restrictions? (Y/N)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e013",
+      "page": 7,
+      "label": "Special-category imports (Vape / Tobacco / Crypto Miner / 3D printer / Solar / Radioactive",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "e014",
+      "page": 7,
+      "label": "DOT/EPA/FDA/USDA/other agency licenses or permits / 其他许可情况",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f001",
+      "page": 7,
+      "label": "Current or prior surety relationship? (Y/N); company and underwriter contact",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f002",
+      "page": 7,
+      "label": "Any other application declined by a surety? (Y/N); explanation",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f003",
+      "page": 7,
+      "label": "Previous bond claim(s) or surety-paid losses? (Y/N); details and amount",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f004",
+      "page": 7,
+      "label": "CBP bond insufficiency or additional-bond demand? (Y/N); attach notice",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f005",
+      "page": 7,
+      "label": "CBP penalties / liquidated damages in past 12 months? number & total ($)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f006",
+      "page": 7,
+      "label": "Post-entry duty adjustments / CBP bills? number, total ($) and description",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f007",
+      "page": 7,
+      "label": "CBP immediate delivery suspended or other sanction? (Y/N); details",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f008",
+      "page": 7,
+      "label": "CBP fraud/negligence investigation? (Y/N); details",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f009",
+      "page": 7,
+      "label": "Current or previous business/owner bankruptcy? (Y/N); date/details",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f010",
+      "page": 8,
+      "label": "Pending lawsuits, judgments or liens? (Y/N); details",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f011",
+      "page": 8,
+      "label": "License suspended / revoked / denied? (Y/N); details",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f012",
+      "page": 8,
+      "label": "Criminal convictions relevant to underwriting? (Y/N); details",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f013",
+      "page": 8,
+      "label": "Other material changes or risk circumstances / 其他重大事项",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "f014",
+      "page": 8,
+      "label": "Any outstanding obligations owed to other sureties? (Y/N); details",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "g001",
+      "page": 8,
+      "label": "Are any goods subject to AD/CVD? (Y/N/Unsure)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "g002",
+      "page": 8,
+      "label": "Goods covered by AD/CVD / 涉及的商品",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "g003",
+      "page": 8,
+      "label": "Country of origin of AD/CVD goods / 原产国",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "g004",
+      "page": 8,
+      "label": "Full 10-digit AD/CVD case no. / 完整10位案件编号",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "g005",
+      "page": 8,
+      "label": "AD/CVD duty rate (%) / 反倾销反补贴税率",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "g006",
+      "page": 8,
+      "label": "Manufacturer / exporter whose rate applies / 适用税率生产商或出口商",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "g007",
+      "page": 8,
+      "label": "AD/CVD entered value past 12 months (USD) / 往年涉案货值",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "g008",
+      "page": 8,
+      "label": "AD/CVD projected entered value next 12 months (USD) / 预计涉案货值",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "g009",
+      "page": 8,
+      "label": "Non-reimbursement statement filed? (Y/N/N/A) / 是否提交非偿还声明",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "g010",
+      "page": 8,
+      "label": "Recent entry packet or supporting case documentation / 最近涉案报关记录",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "g011",
+      "page": 9,
+      "label": "Any other trade remedies (Sec 301 / 232 / safeguard) / 其他贸易救济税种",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h001",
+      "page": 9,
+      "label": "Customs broker(s) name(s) / 合作报关行名称",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h002",
+      "page": 9,
+      "label": "Broker filer code / 报关行Filer Code",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h003",
+      "page": 9,
+      "label": "Broker contact, email, phone and address / 报关行联系人及地址",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h004",
+      "page": 9,
+      "label": "Broker-client relationship since year / 与报关行合作起始年份",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h005",
+      "page": 9,
+      "label": "Importer bank name + branch (no account number) / 进口商银行及分行",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h006",
+      "page": 9,
+      "label": "Broker or vendor credit requested? (Y/N) / 是否申请账期",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h007",
+      "page": 9,
+      "label": "Credit limit requested (USD) / 申请信用额度",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h008",
+      "page": 9,
+      "label": "Accounts payable contact name/title / 应付账款负责人姓名职务",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h009",
+      "page": 9,
+      "label": "Accounts payable phone, email / 财务联系人电话和邮箱",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h010",
+      "page": 9,
+      "label": "Invoice receipt email(s) / 接收发票邮箱",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h011",
+      "page": 9,
+      "label": "Preferred invoice schedule/day/time / 接收发票时间",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h012",
+      "page": 9,
+      "label": "Payment method / 付款方式",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h013",
+      "page": 9,
+      "label": "Invoice PO/work-order reference required? / 发票采购订单要求",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h014",
+      "page": 9,
+      "label": "Other invoice supporting-doc requirements / 发票附件要求",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h015",
+      "page": 10,
+      "label": "Trade reference 1: company, contact, email, phone / 商业参考1",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h016",
+      "page": 10,
+      "label": "Trade reference 2: company, contact, email, phone / 商业参考2",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h017",
+      "page": 10,
+      "label": "Trade reference 3: company, contact, email, phone / 商业参考3",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "h018",
+      "page": 10,
+      "label": "Requested contact for application follow-up / 后续沟通联系人",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "i001",
+      "page": 10,
+      "label": "Custodian activity type (Bonded warehouse / Carrier / CFS / Cartman / AMS)",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "i002",
+      "page": 10,
+      "label": "Warehouse / FTZ site or facility identifier / 仓库或保税区识别号",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "i003",
+      "page": 10,
+      "label": "International carrier (Vessel / Aircraft / Other), SCAC / 航运类型和SCAC",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "i004",
+      "page": 10,
+      "label": "Air: number of aircraft, model, max seating capacity / 航空器数量型号最大座位数",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "i005",
+      "page": 10,
+      "label": "Primary transport destinations / 主要运输目的地",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "i006",
+      "page": 10,
+      "label": "Airport security: list airport(s) / 航空保安机场列表",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "i007",
+      "page": 10,
+      "label": "ISF: filing date and vessel departure date / ISF申报及离港日期",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "i008",
+      "page": 10,
+      "label": "Other requested activities / additional special permits / 其他许可及Bond活动",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "i009",
+      "page": 10,
+      "label": "SCAC / FIRMS code / CES or CFS facility code, as appropriate / 仓库设施代码",
+      "reason": "不适用"
+    },
+    {
+      "field_id": "j001",
+      "page": 10,
+      "label": "Articles / formation certificate available? (Y/N) / 注册证明",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "j002",
+      "page": 11,
+      "label": "IRS CP575 / 147C / EIN proof available? (Y/N) / EIN证明",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "j003",
+      "page": 11,
+      "label": "W-9 or W-8BEN-E where appropriate? (Y/N/N/A) / 税务表格",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "j004",
+      "page": 11,
+      "label": "Company operating agreement or corporate resolution available? (Y/N)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "j005",
+      "page": 11,
+      "label": "Physical address support / lease / utility proof available? (Y/N)",
+      "reason": "资料缺失"
+    },
+    {
+      "field_id": "j006",
+      "page": 11,
+      "label": "Prior bond copy and CBP notices available? (Y/N/N/A)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "j007",
+      "page": 11,
+      "label": "Commercial invoices, entry packets, HTS support if requested? (Y/N)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "j008",
+      "page": 11,
+      "label": "Financial statements / tax returns available if underwriter requests? (Y/N)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "j009",
+      "page": 11,
+      "label": "POA / indemnity / credit-release separately required? (Y/N/Unknown)",
+      "reason": "需客户确认"
+    },
+    {
+      "field_id": "j014",
+      "page": 11,
+      "label": "Additional notes / 其他补充",
+      "reason": "需客户确认"
+    }
+  ]
+}

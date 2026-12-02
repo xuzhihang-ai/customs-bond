@@ -1,0 +1,11 @@
+# ===== 真实客户资料，禁止上传 =====
+2026092404BrightCrate Global LLC/
+2026092404BrightCrate Global LLC.zip
+form_filler_agent/output/
+form_filler_agent/tests/real_output/
+.workbuddy/
+
+# ===== 本机环境与缓存 =====
+.venv/
+__pycache__/
+*.pyc

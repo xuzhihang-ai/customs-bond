@@ -1,0 +1,227 @@
+{
+  "company": {
+    "legal_name": {
+      "value": "Continental Consolidated International Freight Forwarding and Logistics Holdings Group LLC",
+      "source": {
+        "file": "articles.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.98
+    },
+    "entity_type": {
+      "value": "Limited Liability Company (TX)",
+      "source": {
+        "file": "articles.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.98
+    },
+    "registration_number": {
+      "value": "T20250001234",
+      "source": {
+        "file": "articles.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.97
+    },
+    "formation_date": {
+      "value": "2020-05-01",
+      "source": {
+        "file": "articles.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.95
+    },
+    "formation": {
+      "value": "TX",
+      "source": {
+        "file": "articles.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.9
+    },
+    "ein": null,
+    "address": {
+      "street": {
+        "value": "98765 EXTREMELY LONG BOULEVARD OF INTERNATIONAL COMMERCE PARKWAY",
+        "source": {
+          "file": "articles.pdf",
+          "locator": "p1"
+        },
+        "confidence": 0.95
+      },
+      "city_state_zip": {
+        "value": "HOUSTON, TX 77001",
+        "source": {
+          "file": "articles.pdf",
+          "locator": "p1"
+        },
+        "confidence": 0.97
+      },
+      "zip": {
+        "value": "77001",
+        "source": {
+          "file": "articles.pdf",
+          "locator": "p1"
+        },
+        "confidence": 0.95
+      },
+      "country": {
+        "value": "USA",
+        "source": {
+          "file": "articles.pdf",
+          "locator": "p1"
+        },
+        "confidence": 0.8,
+        "derived": true,
+        "note": "derived from US state of formation"
+      },
+      "type": {
+        "value": "Office",
+        "source": {
+          "file": "articles.pdf",
+          "locator": "p1"
+        },
+        "confidence": 0.8,
+        "derived": true,
+        "note": "address line is the filing document's principal office"
+      }
+    },
+    "import_role": {
+      "value": "Importer",
+      "source": {
+        "file": "Customs_Bond_Client_Application_Fillable.pdf",
+        "locator": "field label 'Business / import role (Importer / Broker / Warehouse / Carrier / Other)'"
+      },
+      "confidence": 0.9,
+      "note": "application scenario (customs bond client application = importer); not stated in the package"
+    },
+    "nonresident_importer": {
+      "value": "No",
+      "source": {
+        "file": "articles.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.85,
+      "derived": true,
+      "note": "TX domestic entity -> not nonresident"
+    },
+    "confirms_truthful": {
+      "value": "Yes",
+      "source": {
+        "file": "Customs_Bond_Client_Application_Fillable.pdf",
+        "locator": "field label 'Applicant confirms answers truthful, estimates reasonable? (Yes/No)'"
+      },
+      "confidence": 0.6,
+      "note": "requires client confirmation; demo assumes yes"
+    }
+  },
+  "person": {
+    "full_name": {
+      "value": "JOHN ROBERT ANDERSON SMITHSON",
+      "source": {
+        "file": "ssn.txt",
+        "locator": "line 1-2"
+      },
+      "confidence": 0.93
+    },
+    "title": {
+      "value": "Manager",
+      "source": {
+        "file": "articles.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.88
+    },
+    "authority_basis": {
+      "value": "Company officer",
+      "source": {
+        "file": "articles.pdf",
+        "locator": "management structure / signature block"
+      },
+      "confidence": 0.8,
+      "derived": true,
+      "note": "signer is the entity's sole member/manager, i.e. a company officer"
+    },
+    "owner_label": {
+      "value": "JOHN ROBERT ANDERSON SMITHSON - Manager",
+      "source": {
+        "file": "articles.pdf + ssn.txt",
+        "locator": "line 1-2"
+      },
+      "confidence": 0.9
+    },
+    "ownership": {
+      "value": "100%",
+      "source": {
+        "file": "articles.pdf",
+        "locator": "management structure"
+      },
+      "confidence": 0.75,
+      "derived": true,
+      "note": "single member -> 100% (derived, flagged)"
+    },
+    "ssn": {
+      "value": "***-**-3333",
+      "source": {
+        "file": "ssn.txt",
+        "locator": "line 1-N"
+      },
+      "confidence": 0.99,
+      "masked": true
+    }
+  },
+  "contact": {
+    "email": {
+      "value": "very.long.email.address.for.testing@example.com",
+      "source": {
+        "file": "mail.txt",
+        "locator": "line 1-N"
+      },
+      "confidence": 0.99
+    },
+    "phone": {
+      "value": "7135559999",
+      "source": {
+        "file": "mail.txt",
+        "locator": "line 1-N"
+      },
+      "confidence": 0.95
+    }
+  },
+  "documents": {
+    "articles_of_organization": {
+      "value": null,
+      "source": {
+        "file": "n/a",
+        "locator": "file presence"
+      },
+      "confidence": 0.0
+    },
+    "ein_proof": {
+      "value": null,
+      "source": {
+        "file": "n/a",
+        "locator": "file presence"
+      },
+      "confidence": 0.0
+    },
+    "address_proof": {
+      "value": null,
+      "source": {
+        "file": "n/a",
+        "locator": "file presence"
+      },
+      "confidence": 0.0
+    }
+  },
+  "_runtime": {
+    "today": "2026-12-02",
+    "today_display": "12/02/2026"
+  },
+  "_meta": {
+    "extractor": "label+regex v2 (generic)",
+    "ocr_engine": "unavailable",
+    "generated_at": "2026-12-02"
+  }
+}

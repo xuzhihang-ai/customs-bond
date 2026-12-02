@@ -1,0 +1,8 @@
+# 运行依赖（Python 3.12+，实测 PyMuPDF 2.2 / Windows）
+# 锁定主依赖版本，避免不同 PyMuPDF 版本的 AcroForm 行为差异导致结果漂移。
+pymupdf==2.2
+
+# 可选：图片/扫描 PDF OCR。未安装时记为 ocr/skipped，不编造内容，主流程不受影响。
+# 另需在系统里安装 tesseract 可执行文件（不在 pip 内）。
+# pytesseract>=0.3.10
+# Pillow>=10

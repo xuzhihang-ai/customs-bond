@@ -1,0 +1,247 @@
+{
+  "company": {
+    "legal_name": {
+      "value": "Northwind Harbor Trading LLC",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——公司章程.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.98
+    },
+    "entity_type": {
+      "value": "Limited Liability Company (NY)",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——申请通知书.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.98
+    },
+    "registration_number": {
+      "value": "N20260318742",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——公司章程.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.97
+    },
+    "formation_date": {
+      "value": "2025-03-14",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——公司章程.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.95
+    },
+    "formation": {
+      "value": "NY",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——公司章程.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.9
+    },
+    "ein": {
+      "value": "83-1746029",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——EIN.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.99
+    },
+    "address": {
+      "street": {
+        "value": "1280 BROADWAY AVE",
+        "source": {
+          "file": "Northwind Harbor Trading LLC——EIN.pdf",
+          "locator": "p1"
+        },
+        "confidence": 0.95,
+        "conflict": true,
+        "alternatives": [
+          {
+            "value": "1280 BROADWAY AVE, NEW YORK, NY 10001",
+            "source": {
+              "file": "Northwind Harbor Trading LLC——SSN.txt",
+              "locator": "line 1-N"
+            },
+            "occurrences": 1,
+            "confidence": 0.95
+          }
+        ],
+        "note": "multiple street addresses; kept all candidates per FR-3"
+      },
+      "city_state_zip": {
+        "value": "NEW YORK, NY 10001",
+        "source": {
+          "file": "Northwind Harbor Trading LLC——EIN.pdf",
+          "locator": "p1"
+        },
+        "confidence": 0.97
+      },
+      "zip": {
+        "value": "10001",
+        "source": {
+          "file": "Northwind Harbor Trading LLC——EIN.pdf",
+          "locator": "p1"
+        },
+        "confidence": 0.95
+      },
+      "country": {
+        "value": "USA",
+        "source": {
+          "file": "Northwind Harbor Trading LLC——EIN.pdf + Northwind Harbor Trading LLC——公司章程.pdf",
+          "locator": "p1"
+        },
+        "confidence": 0.8,
+        "derived": true,
+        "note": "derived from US state of formation"
+      },
+      "type": {
+        "value": "Office",
+        "source": {
+          "file": "Northwind Harbor Trading LLC——EIN.pdf + Northwind Harbor Trading LLC——公司章程.pdf",
+          "locator": "p1"
+        },
+        "confidence": 0.8,
+        "derived": true,
+        "note": "address line is the filing document's principal office"
+      }
+    },
+    "import_role": {
+      "value": "Importer",
+      "source": {
+        "file": "Customs_Bond_Client_Application_Fillable.pdf",
+        "locator": "field label 'Business / import role (Importer / Broker / Warehouse / Carrier / Other)'"
+      },
+      "confidence": 0.9,
+      "note": "application scenario (customs bond client application = importer); not stated in the package"
+    },
+    "nonresident_importer": {
+      "value": "No",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——公司章程.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.85,
+      "derived": true,
+      "note": "NY domestic entity -> not nonresident"
+    },
+    "confirms_truthful": {
+      "value": "Yes",
+      "source": {
+        "file": "Customs_Bond_Client_Application_Fillable.pdf",
+        "locator": "field label 'Applicant confirms answers truthful, estimates reasonable? (Yes/No)'"
+      },
+      "confidence": 0.6,
+      "note": "requires client confirmation; demo assumes yes"
+    }
+  },
+  "person": {
+    "full_name": {
+      "value": "MARCUS DANIEL WEBBER",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——SSN.txt",
+        "locator": "line 1-2"
+      },
+      "confidence": 0.93
+    },
+    "title": {
+      "value": "Sole Member",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——EIN.pdf",
+        "locator": "p1"
+      },
+      "confidence": 0.88
+    },
+    "authority_basis": {
+      "value": "Company officer",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——EIN.pdf + Northwind Harbor Trading LLC——公司章程.pdf",
+        "locator": "management structure / signature block"
+      },
+      "confidence": 0.8,
+      "derived": true,
+      "note": "signer is the entity's sole member/manager, i.e. a company officer"
+    },
+    "owner_label": {
+      "value": "MARCUS DANIEL WEBBER - Sole Member",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——EIN.pdf + Northwind Harbor Trading LLC——SSN.txt",
+        "locator": "line 1-2"
+      },
+      "confidence": 0.9
+    },
+    "ownership": {
+      "value": "100%",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——EIN.pdf",
+        "locator": "management structure"
+      },
+      "confidence": 0.75,
+      "derived": true,
+      "note": "single member -> 100% (derived, flagged)"
+    },
+    "ssn": {
+      "value": "***-**-9081",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——SSN.txt",
+        "locator": "line 1-N"
+      },
+      "confidence": 0.99,
+      "masked": true
+    }
+  },
+  "contact": {
+    "email": {
+      "value": "northwind.harbor.trade@example.com",
+      "source": {
+        "file": "邮箱电话.txt",
+        "locator": "line 1-N"
+      },
+      "confidence": 0.99
+    },
+    "phone": {
+      "value": "2125550147",
+      "source": {
+        "file": "邮箱电话.txt",
+        "locator": "line 1-N"
+      },
+      "confidence": 0.95
+    }
+  },
+  "documents": {
+    "articles_of_organization": {
+      "value": "Yes",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——公司章程.pdf",
+        "locator": "file presence"
+      },
+      "confidence": 0.99
+    },
+    "ein_proof": {
+      "value": "Yes",
+      "source": {
+        "file": "Northwind Harbor Trading LLC——EIN.pdf",
+        "locator": "file presence"
+      },
+      "confidence": 0.99
+    },
+    "address_proof": {
+      "value": null,
+      "source": {
+        "file": "n/a",
+        "locator": "file presence"
+      },
+      "confidence": 0.0
+    }
+  },
+  "_runtime": {
+    "today": "2026-12-02",
+    "today_display": "12/02/2026"
+  },
+  "_meta": {
+    "extractor": "label+regex v2 (generic)",
+    "ocr_engine": "unavailable",
+    "generated_at": "2026-12-02"
+  }
+}
